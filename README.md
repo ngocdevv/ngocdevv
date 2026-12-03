@@ -2,7 +2,7 @@
 
 ### Mobile Developer · iOS & Android
 
-I build mobile apps and native modules with **React Native, Expo, TypeScript, Swift, and Kotlin**. Based in Ho Chi Minh City, Vietnam, I focus on native integrations, gestures, animation, and graphics—and contribute fixes to the libraries behind them.
+I build mobile apps and native modules with **React Native, Expo, TypeScript, Swift, and Kotlin**. Based in Ho Chi Minh City, Vietnam, I focus on native integrations, gestures, animation, and graphics—and contribute fixes to the libraries behind them. I'm also the founder of [Native Cook](https://nativecook.dev/), a catalog of animated UI blocks built in React Native, SwiftUI and Jetpack Compose.
 
 [Portfolio](https://ngocdevv.com/) · [LinkedIn](https://www.linkedin.com/in/ngocdevv/) · [Email](mailto:ngocdevv@gmail.com)
 
