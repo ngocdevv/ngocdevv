@@ -6,6 +6,8 @@ I build mobile apps and native modules with **React Native, Expo, TypeScript, Sw
 
 [Portfolio](https://ngocdevv.com/) · [LinkedIn](https://www.linkedin.com/in/ngocdevv/) · [Email](mailto:ngocdevv@gmail.com)
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/ngocdevv)
+
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
